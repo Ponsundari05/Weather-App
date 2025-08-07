@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Weather App</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="weather-card">
+            <h1>Weather Cheaker</h1>
+            <div class="search-box">
+                <input type="text" id="cityinput" placeholder="Enter city name">
+                <button onclick="getweather()">Search</button>
+            </div>
+       
+        
+            <div id="weatherinfo" class="info hidden">
+                <h2 id="cityname"></h2>
+                <p id="localtime"></p>
+                <img id="weathericon" src="" alt="weathericon">
+                <p id="temperature"></p>
+                <p id="description"></p>
+            </div>
+
+            <div id="details" class="details-row">
+                 <span id="humidity"></span>
+                 <span id="wind"></span>
+                </div>
+
+            <p id="error" class ="error hidden">City not found.Try again</p>
+
+        </div>
+
+        <script src="script.js"></script>
+        
+    </body>
+</html>
